@@ -27,9 +27,8 @@ The analysis integrates **6 relational CSV datasets** to form a unified analytic
 1. `sales.csv` – Order transactions, quantities, and total sales value
 2. `products.csv` – SKU details, categories, cost price, and selling price
 3. `stores.csv` – Store IDs, locations, and city mappings
-4. `customers.csv` – Customer demographics and segments
-5. `inventory.csv` – Current stock levels and reorder thresholds
-6. `promotions.csv` – Discount campaigns and promotional periods
+4. `inventory.csv` – Current stock levels and reorder thresholds
+
 
 ---
 
