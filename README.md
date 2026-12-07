@@ -23,7 +23,7 @@ Retail businesses generate massive amounts of transactional data across multiple
 ---
 
 ## 📂 Dataset Architecture
-The analysis integrates **6 relational CSV datasets** to form a unified analytical table:
+The analysis integrates **4 relational CSV datasets** to form a unified analytical table:
 1. `sales.csv` – Order transactions, quantities, and total sales value
 2. `products.csv` – SKU details, categories, cost price, and selling price
 3. `stores.csv` – Store IDs, locations, and city mappings
